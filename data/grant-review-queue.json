@@ -202,34 +202,6 @@
     "source": "European Commission SEDIA Search API"
   },
   {
-    "identifier": "HORIZON-NEB-2026-01-PARTICIPATION-03",
-    "title": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03",
-    "deadline": "2026-12-01T00:00:00.000+0000",
-    "officialSource": true,
-    "eligibilityVerified": false,
-    "eligibilitySignals": [
-      "ngo"
-    ],
-    "triage": "VERIFY",
-    "priority": "MEDIUM",
-    "triageReason": "Official source and deadline are available, but UTGA eligibility is not verified.",
-    "matchedTerms": [],
-    "topicBudget": {
-      "action": "HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions",
-      "expectedGrants": 3,
-      "minContribution": 5000000,
-      "maxContribution": 5000000,
-      "totalTopicBudget": 15000000,
-      "plannedOpeningDate": "2026-05-05",
-      "deadlineModel": "single-stage",
-      "deadlineDates": [
-        "2026-12-01"
-      ]
-    },
-    "source": "European Commission SEDIA Search API"
-  },
-  {
     "identifier": "HORIZON-NEB-2027-01-PARTICIPATION-01",
     "title": "The transformative potential of co-governance in the green transition of neighbourhoods",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-PARTICIPATION-01",
